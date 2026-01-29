@@ -1,40 +1,20 @@
-# CSC315 Remote Demo App 🚀
+# CSC315 Remote Demo App 
 
-A Flutter application built for **CSC315** that demonstrates consuming a REST API using the **Repository Pattern**. The app fetches data from JSONPlaceholder and displays it in a clean, scrollable list.
+This is an application that uses a REST API with the Repository structure, to fetch data from JSONPlaceholder and displays it in a list.
 
-## 📱 Screenshots
+## Screenshot
 
 ![App Screenshot](screenshot.png)
 
-## ✨ Features
+##  Core Features
 
 * **GET Request:** Fetches a list of posts from `https://jsonplaceholder.typicode.com/posts`.
 * **POST Request:** Includes logic to create new posts via the Repository.
 * **Asynchronous UI:** Uses `FutureBuilder` to handle loading states and data display.
 * **Clean Architecture:** Separates logic into distinct layers (UI, Data, Logic).
 
-## 🛠️ Project Structure
 
-The project follows a modular structure for better maintainability:
-
-
-```
-
-lib/
-├── main.dart                   # UI Layer (FutureBuilder & ListView)
-├── models/
-│   └── post.dart               # Data Model (fromJson / toJson)
-└── repository/
-└── post_repository.dart    # API Logic (http.get / http.post)
-
-```
-
-## 📦 Dependencies
-
-* [http](https://pub.dev/packages/http): ^1.x.x
-* flutter/material.dart
-
-## 🚀 How to Run
+## How to oPen this app
 
 1.  **Clone the repository:**
     ```bash
@@ -52,7 +32,3 @@ lib/
     ```bash
     flutter run -d chrome
     ```
-
-
-
-
